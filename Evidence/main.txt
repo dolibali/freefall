@@ -1,0 +1,31 @@
+[0/1] Planning build
+Building for debugging...
+[0/9] Write sources
+[1/9] Write swift-version--58304C5D6DBC2206.txt
+[3/5] Emitting module FreefallAppTests
+[4/5] Compiling FreefallAppTests AskFieldRecallTests.swift
+[4/6] Write Objects.LinkFileList
+[5/6] Linking FreefallPackageTests
+Build complete! (2.53s)
+Test Suite 'Selected tests' started at 2026-12-26 10:04:24.007.
+Test Suite 'FreefallPackageTests.xctest' started at 2026-12-26 10:04:24.008.
+Test Suite 'FreefallPackageTests.xctest' passed at 2026-12-26 10:04:24.008.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-12-26 10:04:24.008.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+◇ Test run started.
+↳ Testing Library Version: 1743
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Test askFieldRestoresDraftAfterBrowsing() started.
+Draft: Find my notes
+Up | expected: Open Calendar | field: Find my notes
+✘ Test askFieldRestoresDraftAfterBrowsing() recorded an issue at AskFieldRecallTests.swift:83:9: Expectation failed: (actual → "Find my notes") == (expected → "Open Calendar")
+Up | expected: Open Calculator | field: Find my notes
+✘ Test askFieldRestoresDraftAfterBrowsing() recorded an issue at AskFieldRecallTests.swift:83:9: Expectation failed: (actual → "Find my notes") == (expected → "Open Calculator")
+Down | expected: Open Calendar | field: Find my notes
+✘ Test askFieldRestoresDraftAfterBrowsing() recorded an issue at AskFieldRecallTests.swift:83:9: Expectation failed: (actual → "Find my notes") == (expected → "Open Calendar")
+Down | expected: Find my notes | field: Find my notes
+✘ Test askFieldRestoresDraftAfterBrowsing() failed after 11.580 seconds with 3 issues.
+↳ // Run alone in a logged-in Mac session. Only the test window receives events.
+↳ // FREEFALL_TEST_RECALL=demo slows the same sequence for a recording.
+✘ Test run with 1 test in 0 suites failed after 11.581 seconds with 3 issues.

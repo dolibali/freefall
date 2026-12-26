@@ -1,0 +1,26 @@
+[0/1] Planning build
+Building for debugging...
+[0/9] Write sources
+[1/9] Write swift-version--58304C5D6DBC2206.txt
+[3/5] Emitting module FreefallAppTests
+[4/5] Compiling FreefallAppTests AskFieldRecallTests.swift
+[4/6] Write Objects.LinkFileList
+[5/6] Linking FreefallPackageTests
+Build complete! (3.63s)
+Test Suite 'Selected tests' started at 2026-12-26 10:04:41.937.
+Test Suite 'FreefallPackageTests.xctest' started at 2026-12-26 10:04:41.939.
+Test Suite 'FreefallPackageTests.xctest' passed at 2026-12-26 10:04:41.939.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-12-26 10:04:41.939.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+◇ Test run started.
+↳ Testing Library Version: 1743
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Test askFieldRestoresDraftAfterBrowsing() started.
+Draft: Find my notes
+Up | expected: Open Calendar | field: Open Calendar
+Up | expected: Open Calculator | field: Open Calculator
+Down | expected: Open Calendar | field: Open Calendar
+Down | expected: Find my notes | field: Find my notes
+✔ Test askFieldRestoresDraftAfterBrowsing() passed after 11.663 seconds.
+✔ Test run with 1 test in 0 suites passed after 11.664 seconds.

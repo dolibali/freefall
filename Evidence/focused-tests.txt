@@ -1,0 +1,46 @@
+[0/1] Planning build
+Building for debugging...
+[0/10] Write sources
+[1/10] Write swift-version--58304C5D6DBC2206.txt
+[3/6] Emitting module FreefallAppTests
+[4/6] Compiling FreefallAppTests AskFieldRecallTests.swift
+[4/6] Write Objects.LinkFileList
+[5/6] Linking FreefallPackageTests
+Build complete! (8.75s)
+Test Suite 'Selected tests' started at 2026-12-26 10:10:08.817.
+Test Suite 'FreefallPackageTests.xctest' started at 2026-12-26 10:10:08.818.
+Test Suite 'FreefallPackageTests.xctest' passed at 2026-12-26 10:10:08.818.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-12-26 10:10:08.819.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+◇ Test run started.
+↳ Testing Library Version: 1743
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite AskFieldFocusTests started.
+◇ Test theAskFieldIsFirstResponderOnceTheBoxOpens() started.
+✔ Test theAskFieldIsFirstResponderOnceTheBoxOpens() passed after 0.664 seconds.
+◇ Test theFocusIsSetAgainWhenTheAppBecomesActive() started.
+✔ Test theFocusIsSetAgainWhenTheAppBecomesActive() passed after 0.826 seconds.
+◇ Test anActiveAppIsFocusedWithNoWait() started.
+✔ Test anActiveAppIsFocusedWithNoWait() passed after 0.405 seconds.
+✔ Suite AskFieldFocusTests passed after 1.897 seconds.
+◇ Test typedRequestWithoutScreenRecordingIsNotSentAndSaysWhatToTurnOn() started.
+✔ Test typedRequestWithoutScreenRecordingIsNotSentAndSaysWhatToTurnOn() passed after 0.045 seconds.
+◇ Test arrowKeysRecallTypedRequestsAndRestoreTheDraft() started.
+✔ Test arrowKeysRecallTypedRequestsAndRestoreTheDraft() passed after 0.021 seconds.
+◇ Suite DrawClientTests started.
+◇ Test drawLinesAreShownAndAcknowledged() started.
+✔ Test drawLinesAreShownAndAcknowledged() passed after 0.065 seconds.
+◇ Test limitsOnScreen() started.
+✔ Test limitsOnScreen() passed after 0.178 seconds.
+✔ Suite DrawClientTests passed after 0.244 seconds.
+◇ Suite FlightDispatchTests started.
+◇ Test clickRunsWhileTheCompanionIsStillFlying() started.
+flight dispatch: ready 0 ms, done 1 ms, lands 550 ms
+✔ Test clickRunsWhileTheCompanionIsStillFlying() passed after 0.069 seconds.
+✔ Suite FlightDispatchTests passed after 0.069 seconds.
+◇ Suite GuideTests started.
+◇ Test guideSessionRefusesAClickLineFromTheWire() started.
+✔ Test guideSessionRefusesAClickLineFromTheWire() passed after 0.013 seconds.
+✔ Suite GuideTests passed after 0.013 seconds.
+✔ Test run with 9 tests in 4 suites passed after 2.294 seconds.

@@ -1,0 +1,62 @@
+Selected lines from the local Swift runs. These excerpts omit build noise,
+local paths and unrelated test data. The two recorded window tests have
+their own complete output files. Timings reflect local load.
+
+Candidate, app/scripts/test.sh --no-parallel
+✔ Suite AskFieldFocusTests passed after 2.576 seconds.
+➜ Test askFieldRestoresDraftAfterBrowsing() skipped.
+✔ Test typedRequestWithoutScreenRecordingIsNotSentAndSaysWhatToTurnOn() passed after 0.008 seconds.
+✔ Test arrowKeysRecallTypedRequestsAndRestoreTheDraft() passed after 0.010 seconds.
+➜ Test roundTripOnATestService() skipped.
+➜ Test whereDoISearchPointsAtTheSearchField() skipped.
+➜ Test demoThenRealProviderThroughTheKeychain() skipped.
+➜ Test aStoppedAppNeverStallsCapture() skipped.
+➜ Test anOpenPopoverIsTargetedFirst() skipped.
+➜ Test anOpenMenuIsTargetedFirst() skipped.
+✔ Test run with 816 tests in 85 suites passed after 37.596 seconds.
+
+Clean main, make ci-swift, first run
+flight dispatch: ready 0 ms, done 109 ms, lands 550 ms
+✔ Test run with 814 tests in 85 suites passed after 12.008 seconds.
+
+Clean main, make ci-swift, second run
+flight dispatch: ready 0 ms, done 42 ms, lands 550 ms
+✘ Test drawLinesAreShownAndAcknowledged() failed after 5.933 seconds with 5 issues.
+✘ Test limitsOnScreen() failed after 8.102 seconds with 2 issues.
+✘ Suite DrawClientTests failed after 8.126 seconds with 7 issues.
+✘ Test run with 814 tests in 85 suites failed after 15.424 seconds with 7 issues.
+make: *** [ci-swift] Error 1
+
+Candidate, make ci-swift, first run
+flight dispatch: ready 0 ms, done 787 ms, lands 550 ms
+✘ Test clickRunsWhileTheCompanionIsStillFlying() failed after 4.465 seconds with 1 issue.
+✘ Suite FlightDispatchTests failed after 5.704 seconds with 1 issue.
+✘ Test run with 816 tests in 85 suites failed after 12.293 seconds with 1 issue.
+make: *** [ci-swift] Error 1
+
+Candidate, make ci-swift, second run
+flight dispatch: ready 0 ms, done 568 ms, lands 550 ms
+✘ Test clickRunsWhileTheCompanionIsStillFlying() failed after 2.036 seconds with 1 issue.
+✘ Suite FlightDispatchTests failed after 3.218 seconds with 1 issue.
+✘ Test run with 816 tests in 85 suites failed after 9.525 seconds with 1 issue.
+make: *** [ci-swift] Error 1
+
+Candidate, make ci-swift, third run
+flight dispatch: ready 0 ms, done 14 ms, lands 550 ms
+✘ Test limitsOnScreen() failed after 9.535 seconds with 1 issue.
+✘ Suite DrawClientTests failed after 9.581 seconds with 1 issue.
+✘ Test run with 816 tests in 85 suites failed after 20.557 seconds with 1 issue.
+make: *** [ci-swift] Error 1
+
+Candidate, make ci-swift, fourth run
+✘ Test clickRunsWhileTheCompanionIsStillFlying() recorded an issue at FlightDispatchTests.swift:47:9: Expectation failed: (first.at → 12272.670273333337) < (lands → 12271.746648333336)
+flight dispatch: ready 0 ms, done 1473 ms, lands 550 ms
+✘ Test limitsOnScreen() recorded an issue at DrawClientTests.swift:84:9: Expectation failed: (errors.count == 1 → false) && (errors[0].hasPrefix("draw_limit") → <not evaluated>)
+✘ Test limitsOnScreen() recorded an issue at DrawClientTests.swift:85:9: Expectation failed: (s.overlay?.drawing.store.board.kept → 1) == (DrawLimits.maxKept → 8)
+Swift/ContiguousArrayBuffer.swift:692: Fatal error: Index out of range
+make: *** [ci-swift] Error 1
+
+Feature without the opt-in proof test, make ci-swift
+✘ Test guideSessionRefusesAClickLineFromTheWire() recorded an issue at GuideTests.swift:109:9: Expectation failed: (done.count == 2 && done[0].0 == "click 500 250" → false) && (done[0].1.error == Executor.guideRefusal → <not evaluated>)
+Swift/ContiguousArrayBuffer.swift:692: Fatal error: Index out of range
+make: *** [ci-swift] Error 1
